@@ -22,8 +22,8 @@ services:
       DB_USERNAME: ${DB_USERNAME:-adsuser}
       DB_PASSWORD: ${DB_PASSWORD:-SenhaForte123}
       DB_SSLMODE: ${DB_SSLMODE:-disable}
-      KEYCLOAK_ISSUER_URI: ${KEYCLOAK_ISSUER_URI:-http://localhost:8080/realms/apo}
-      APP_CORS_ALLOWED_ORIGINS: ${APP_CORS_ALLOWED_ORIGINS:-http://localhost,http://localhost:80,http://localhost:5173}
+      KEYCLOAK_ISSUER_URI: ${KEYCLOAK_ISSUER_URI:-http://54.152.226.163:8080/realms/apo}
+      APP_CORS_ALLOWED_ORIGINS: ${APP_CORS_ALLOWED_ORIGINS:-http://54.152.226.163,http://54.152.226.163:80}
       UPLOADS_DIR: /app/uploads
     ports:
       - "3000:3000"
@@ -38,8 +38,8 @@ services:
     build:
       context: ./Frontend/grad-flow-buddy-main
       args:
-        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:3000}
-        VITE_KEYCLOAK_URL: ${VITE_KEYCLOAK_URL:-http://localhost:8080}
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://54.152.226.163:3000}
+        VITE_KEYCLOAK_URL: ${VITE_KEYCLOAK_URL:-http://54.152.226.163:8080}
         VITE_KEYCLOAK_REALM: ${VITE_KEYCLOAK_REALM:-apo}
         VITE_KEYCLOAK_CLIENT_ID: ${VITE_KEYCLOAK_CLIENT_ID:-apo-frontend}
     container_name: apo-frontend
