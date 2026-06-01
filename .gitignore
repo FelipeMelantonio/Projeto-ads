@@ -1,0 +1,21 @@
+.DS_Store
+.vscode/
+
+# Environment files with real secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Frontend
+Frontend/grad-flow-buddy-main/node_modules/
+Frontend/grad-flow-buddy-main/dist/
+
+# Backend
+Backend/apo-backend/.gradle/
+Backend/apo-backend/build/
+Backend/apo-backend/uploads/
+!Backend/apo-backend/gradle/wrapper/gradle-wrapper.jar
+
+# Logs
+*.log

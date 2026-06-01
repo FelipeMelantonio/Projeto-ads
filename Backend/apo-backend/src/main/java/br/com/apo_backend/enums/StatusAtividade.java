@@ -1,0 +1,13 @@
+package br.com.apo_backend.enums;
+
+public enum StatusAtividade {
+    RASCUNHO,
+    EM_AVALIACAO_ORIENTADOR,
+    REJEITADA_ORIENTADOR,
+    EM_AVALIACAO_COMISSAO,
+    REJEITADA_COMISSAO,
+    EM_AVALIACAO_COORDENADOR,
+    APROVADA,
+    REPROVADA,
+    ARQUIVADA
+}

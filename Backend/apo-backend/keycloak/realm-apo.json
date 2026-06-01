@@ -1,0 +1,139 @@
+{
+  "realm": "apo",
+  "enabled": true,
+  "displayName": "Sistema APO",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "roles": {
+    "realm": [
+      { "name": "ROLE_ALUNO" },
+      { "name": "ROLE_PROFESSOR" },
+      { "name": "ROLE_ORIENTADOR" },
+      { "name": "ROLE_COMISSAO" },
+      { "name": "ROLE_COORDENADOR" },
+      { "name": "ROLE_SECRETARIA" },
+      { "name": "ROLE_ADMIN" }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "apo-frontend",
+      "name": "APO Frontend",
+      "enabled": true,
+      "publicClient": true,
+      "protocol": "openid-connect",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "redirectUris": [
+        "http://localhost:5173/*",
+        "http://127.0.0.1:5173/*",
+        "http://54.152.226.163/*"
+      ],
+      "webOrigins": [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://54.152.226.163"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256"
+      },
+      "defaultClientScopes": [
+        "web-origins",
+        "acr",
+        "profile",
+        "roles",
+        "email"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "username": "aluno",
+      "email": "aluno@apo.local",
+      "firstName": "Aluno",
+      "lastName": "Mestrando",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Aluno@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_ALUNO"]
+    },
+    {
+      "username": "professor",
+      "email": "professor@apo.local",
+      "firstName": "Professor",
+      "lastName": "PPGCA",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Professor@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_PROFESSOR"]
+    },
+    {
+      "username": "orientador",
+      "email": "orientador@apo.local",
+      "firstName": "Prof.",
+      "lastName": "Orientador",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Orientador@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_PROFESSOR", "ROLE_ORIENTADOR"]
+    },
+    {
+      "username": "comissao",
+      "email": "comissao@apo.local",
+      "firstName": "Prof.",
+      "lastName": "Comissao",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Comissao@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_PROFESSOR", "ROLE_COMISSAO"]
+    },
+    {
+      "username": "coordenador",
+      "email": "coordenador@apo.local",
+      "firstName": "Coordenador",
+      "lastName": "APO",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Coordenador@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_PROFESSOR", "ROLE_COORDENADOR"]
+    },
+    {
+      "username": "secretaria",
+      "email": "secretaria@apo.local",
+      "firstName": "Secretaria",
+      "lastName": "APO",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Secretaria@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_SECRETARIA"]
+    },
+    {
+      "username": "admin",
+      "email": "admin@apo.local",
+      "firstName": "Admin",
+      "lastName": "APO",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "Admin@123", "temporary": false }
+      ],
+      "realmRoles": ["ROLE_ADMIN"]
+    }
+  ]
+}
