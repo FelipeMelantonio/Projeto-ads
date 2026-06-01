@@ -25,11 +25,7 @@ psql -h localhost -p 5432 -U adsuser -d adsdb
 
 ## 2. Variaveis
 
-Copie o exemplo:
-
-```bash
-cp .env.ec2.example .env
-```
+As variaveis de deploy estao no arquivo `.env.ec2`.
 
 O IP publico configurado neste projeto e `54.152.226.163`. Se ele mudar, atualize `.env.ec2`.
 
